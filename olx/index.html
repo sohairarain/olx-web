@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olx</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="parent-header">
+        <div class="header-div"> 
+            <a  href=""><svg class="logo" height="20" viewBox="0 0 36.289 20.768" alt="Logo" class="_8113da19"><path d="M18.9 20.77V0h4.93v20.77zM0 10.39a8.56 8.56 0 1 1 8.56 8.56A8.56 8.56 0 0 1 0 10.4zm5.97-.01a2.6 2.6 0 1 0 2.6-2.6 2.6 2.6 0 0 0-2.6 2.6zm27 5.2l-1.88-1.87-1.87 1.88H25.9V12.3l1.9-1.9-1.9-1.89V5.18h3.27l1.92 1.92 1.93-1.92h3.27v3.33l-1.9 1.9 1.9 1.9v3.27z"></path></svg>
+                </a> 
+                <div class="header-car">
+                 <a class="header-car-a" href="">
+                    <img class="car-image" src="https://www.olx.com.pk/assets/iconMotors.6bf280165e43e55b173d0a53551e2bfb.png" alt="">
+                    <span id="header-motors">motors</span>
+                </a>
+                </div>
+
+                <div class="home-header">
+                    <a href="" class="header-home-image-a">
+                        <img class="home-image" src="https://media.istockphoto.com/id/183881669/photo/house.jpg?s=612x612&w=0&k=20&c=3fc8gr2HoLQwgIJnE568SpuDj4tgkQeMKumtCMnvPoA=" alt="">
+                        <span id="header-property">property</span>
+                    </a>
+                </div>
+                      
+                <div class="header-login">
+                
+                    <a href="" class="header-login-a">
+                
+                        <span id="login">login</span>
+                    
+                </a>
+                <div class="header-sell">
+                     <svg  class="header-plus-image" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+</svg>
+
+                    <span class="header-sell-text">
+                        sell
+                    </span>
+
+
+                </div>
+
+
+                </div>
+            </div>
+    </div>
+
+    <div class="search-div">
+        <div class="search-border">
+            <img class="search-location-image" src="data:image/png;base64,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" alt="">
+            <form action="">
+                
+                <input id="location-box" type="text" value="pakistan">
+                
+            </form>
+            <img class="search-location-image" src="https://cdn1.iconfinder.com/data/icons/basic-17/80/75_BO_arrow_down-512.png" alt="">
+                    
+        </div>
+
+        <div class="search-main-div" >
+            <form  class="search-product-border" action="">
+            <input placeholder="Find Cars,Mobile Phones and more" class="main-search-box" type="text" >
+
+              <div class="search-icon-button">
+      
+            <svg id="search" class="search-svg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+              </svg>
+
+              <button class="button" name="search">
+                <h1 id="search-text"  >search</h1>
+
+
+              </button>
+              
+         </form>
+</div>
+        </div>
+
+    </div>
+    
+
+</header>
+
+
+<div>
+
+<div class="list-div">
+    <ul class="list-ul">
+        <li class="category">all categories</li>
+        <li class="category">mobile phones</li>
+        <li class="category">cars</li>
+        <li class="category">motorcycles</li>
+        <li class="category">houses</li>
+        <li class="category">video-audio</li>
+        <li class="category">tablets</li>
+        <li class="category">land & plots</li>
+
+    </ul>
+</div>
+
+
+<div class="ad" >
+    <PIcture class="center-ad">
+<img   src="https://images.olx.com.pk/thumbnails/579673968-800x600.webp" alt="" loading="auto" class="ad-image">    
+
+</PIcture>
+<picture class="center-ad">
+    <img src="https://i.dawn.com/primary/2017/09/59c9491287dc0.jpg" alt=" " class="ad-images">
+</picture>
+
+</div>
+
+<main class="center-body">
+<div class="box-svg">
+<a href="">
+    <div class="first-svg"> 
+<img id="box-0" class="iphone-image" src="https://regen.pk/cdn/shop/files/REGEN-iPhone16ProMax-WhiteTitanium.png?v=1735375790&width=1946"   alt="">
+    
+
+    </div>
+   
+   <p>
+    <span>mobiles</span>
+   </p>
+</a>
+<a href="">
+    <section class="first-svg"> 
+        <img  id="box-1"   class="iphone-image" src="https://toppng.com/uploads/preview/we-offer-proton-car-front-view-11562913377o5wyt8ze3e.png" alt="">
+
+
+</section>
+
+<p>
+<span>vehicles</span>
+</p> 
+</a>
+
+<a href="">
+    <section class="first-svg"> 
+        <img  id="box-2" src="https://w7.pngwing.com/pngs/303/209/png-transparent-real-estate-real-estate-holding-small.png" class="iphone-image" alt="">
+
+
+
+    </section>
+<p>
+        <span>property <br> for sale</span>
+</p>
+    </a>
+
+<a href="">
+    <section class="first-svg"> 
+        <img id="box-3" class="iphone-image" src="https://www.pngfind.com/pngs/m/11-119125_selling-a-house-house-for-sale-png-transparent.png" alt="">
+
+
+    </section>
+<p>
+    <span>property <br> for rent</span>
+</p>
+</a>
+
+<a href="">
+    <section class="first-svg"> 
+       <img  id="box-4" class="iphone-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZRT-nUifHt3BgPjEBSDWUqwMrkWf0WDrCyg&s" alt=""> 
+
+
+    </section>
+    <p>
+    <span>electronic <br> & home...</span>
+    </p>
+ </a>
+
+<a href="">
+<section class="first-svg"> 
+
+        <img  id="box-5"class="iphone-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlU3v2l-M-vdN-v18GymVicc17OAfkloN1nA&s" alt="">
+        
+
+
+
+    </section>
+    <p>
+    <span>
+        bikes
+    </span>
+    </p>
+</a>
+
+<a href="">
+    <section class="first-svg"> 
+        
+<img  id="box-6" class="iphone-image" src="https://img.freepik.com/free-psd/powerful-green-john-deere-tractor-modern-agricultural-machinery_191095-82167.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+
+
+
+</section>
+<p>
+    <span>
+        business <br>industrial &...
+    </span>
+</p>
+</a>    
+
+<a href="">
+    <section class="first-svg"> 
+        <img  id="box-7" class="iphone-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKojS8lag65qUoRIm2YOJnBXi1Z-FM87xeIw&s" alt="">
+
+    </section>
+<p>
+    <span>services</span>
+
+</p>
+</a>
+
+<a href="">
+
+<section class="first-svg"> 
+        
+        <img id="box-8" src=" https://static.vecteezy.com/system/resources/thumbnails/024/585/388/small/3d-cartoon-engineer-team-group-of-engineer-on-transparent-background-generative-ai-png.png" class="iphone-image" alt="">
+
+
+
+    </section>
+<p>
+    <span>jobs</span>
+</p>
+</a>
+
+
+
+    <a href="">
+    <section class="first-svg"> 
+        
+
+        <img  id="box-9"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3WeATsfjfMgcobGKMdwx1WORxGWu95A-PEQ&s" class="iphone-image" alt="">
+
+
+    </section>
+    <p>
+    <span>animals</span>
+    </p>
+    </a>
+
+<a href="">
+    <section class="first-svg"> 
+        <img  id="box-10"class="iphone-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxSzsv448f3R6Ocn1NC61yMUnbrNC4j6Nbmg&s" class="" alt="">
+        
+
+
+
+    </section>
+<p>
+    <span>furniture <br> & home decor
+</span></p>
+</a>
+
+<a href="">|
+    <section class="first-svg"> 
+        <img  id="box-11"src="https://png.pngtree.com/png-vector/20250731/ourmid/pngtree-traditional-red-shalwar-kameez-suit-for-girls-png-image_16945265.webp" class="iphone-image" alt="">
+
+
+
+    </section>
+    <p>
+<span>ladies <br> clothes</span>
+</p>
+</a>
+
+<a href="">
+    <section class="first-svg"> 
+        
+<img  id="box-12" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7bav-Q5G3ZW0bWda2Z13K-VjmyczuJnU-vA&s" class="iphone-image" alt="">
+ 
+
+    </section>
+<p>
+    <span>books,sports <br> & hobbies</span>
+</p>
+</a>
+
+<a href="">
+    </section>
+    <section class="first-svg"> 
+        <img  id="box-13" src="https://png.pngtree.com/png-vector/20240423/ourmid/pngtree-3d-photo-of-colorful-toys-for-children-on-transparent-background-png-image_12306318.png" class="iphone-image" alt="">
+   </section>
+
+<p>
+   <span>toys</span>
+</p>
+</a>
+
+</div>
+</p>
+
+
+
+<div id="product-images">
+<strong>
+    <h1 class="mobile-phone-heading">
+        mobile phones
+    </h1>
+</strong>
+
+<div class="contaner-imagebox">
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZF1sIucd-BMa1HCSzPzSMgUpftsNnIrPiiw&s" alt="">
+        </picture>
+        <div id="mobile-price">
+            <h4>RS 45,000 </h4>
+            <strong class="mobile-spacification">oneplus 9pro 5g pta approvedbr
+                [unloocked]
+            </strong>
+        <address class="mobile-address"> ghulshan-e-iqbal-karacki  </address>
+            
+        </div>
+    </div>
+
+</article>
+
+
+  <nav class="image-box">
+
+      <picture class="parent-image">
+  
+        <img src="https://images.olx.com.pk/thumbnails/580067131-800x600.jpeg" class="mobile" alt="">
+
+      </picture>
+      <div id="mobile-price">
+        <h4> RS2,0000   </h4>
+        
+        <strong class="mobile-spacification">
+             sparx 20c 4g world fastest mobile
+
+        </strong>
+        <address class="mobile-address" >
+        malir ghulshan-e-iqbal-karacki
+        </address>
+
+    </div>
+       </nav>
+
+
+  <nav class="image-box">
+
+      <picture class="parent-image">
+  
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI8EOaSQzQsc9qZAjH_avqoKO2uJRFqh0-ow&s" class="mobile" alt="">
+
+      </picture>
+      <div id="mobile-price">
+        <h4> RS200  ,0000   </h4>
+        
+        <strong class="mobile-spacification">
+             svmsung s23 ultra best camera    
+
+        </strong>
+        <address class="mobile-address" >
+        ilama iqbal road lahore
+        </address>
+
+    </div>
+       </nav>
+
+
+       
+  <nav class="image-box">
+
+      <picture class="parent-image">
+  
+        <img src="https://images.olx.com.pk/thumbnails/579881302-400x300.jpeg" class="mobile" alt="">
+
+      </picture>
+      <div id="mobile-price">
+        <h4> RS37,000   </h4>
+        
+        <strong class="mobile-spacification">
+             tecno saprk 7 punch hole display
+
+        </strong>
+        <address class="mobile-address" >
+        malir ghulshan-karacki
+        </address>
+
+    </div>
+       </nav>
+
+    </div>
+
+<div id="product-image">
+<strong>
+    <h1 class="car-heading">
+        cars
+    </h1>
+</strong>
+</div>
+
+
+    <div class="contaner-imagebox">
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://cache2.pakwheels.com/ad_pictures/1305/tn_toyota-corolla-altis-1-6-automatic-2019-130566820.webp" alt="">
+        </picture>
+        <div id="mobile-price-car">
+            <h4 id="price">RS 45,00lacs   </h4>
+            <strong class="car-name">toyota corolla gli
+            </strong> <br>
+            <span class="car-model">15,000km . 2024</span>
+        <address class="car-address"> ghulshan-e-iqbal-karacki  </address>
+        <span class="upload-date">2days ago</span>
+            
+        </div>
+
+</article>
+
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://cache2.pakwheels.com/ad_pictures/1305/tn_toyota-corolla-altis-1-6-automatic-2019-130566820.webp" alt="">
+        </picture>
+        <div id="mobile-price-car">
+            <h4 id="price">RS 45,00lacs   </h4>
+            <strong class="car-name">toyota corolla gli
+            </strong> <br>
+            <span class="car-model">15,000km . 2024</span>
+        <address class="car-address"> ghulshan-e-iqbal-karacki  </address>
+        <span class="upload-date">2days ago</span>
+            
+        </div>
+
+</article>
+
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://cache2.pakwheels.com/ad_pictures/1305/tn_toyota-corolla-altis-1-6-automatic-2019-130566820.webp" alt="">
+        </picture>
+        <div id="mobile-price-car">
+            <h4 id="price">RS 45,00lacs   </h4>
+            <strong class="car-name">toyota corolla gli
+            </strong> <br>
+            <span class="car-model">15,000km . 2024</span>
+        <address class="car-address"> ghulshan-e-iqbal-karacki  </address>
+        <span class="upload-date">2days ago</span>
+            
+        </div>
+
+</article>
+
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://cache2.pakwheels.com/ad_pictures/1305/tn_toyota-corolla-altis-1-6-automatic-2019-130566820.webp" alt="">
+        </picture>
+        <div id="mobile-price-car">
+            <h4 id="price">RS 45,00lacs   </h4>
+            <strong class="car-name">toyota corolla gli
+            </strong> <br>
+            <span class="car-model">15,000km . 2024</span>
+        <address class="car-address"> ghulshan-e-iqbal-karacki  </address>
+        <span class="upload-date">2days ago</span>
+            
+        </div>
+
+</article></div>
+
+
+</div>
+
+
+
+<div id="product-image">
+<strong>
+    <h1 class="bike-heading">
+        bike & motorcycles
+    </h1>
+</strong>   
+</div>
+
+
+    <div class="contaner-imagebox">
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4j4a3E8JozyNjOcuSJu8j9GQrYWA5u_gkEA&s   " alt="">
+        </picture>
+        <div id="mobile-price-car">
+            <h4 id="price">RS 1,20 lac   </h4>
+            <strong class="car-name">honda cd70 air sespantion
+            </strong> <br>
+            <span class="car-model">200km . 2024</span>
+        <address class="car-address"> ghulshan-e-hadid-karacki  </address>
+        <span class="upload-date">7days ago</span>
+            
+        </div>
+
+</article>
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://cache3.pakwheels.com/ad_pictures/1320/tn_metro-thrill-2024-132049994.webp" alt="">
+        </picture> 
+        <div id="mobile-price-car">
+            <h4 id="price">RS 1,80 lac   </h4>
+            <strong class="car-name">metro bike for sale 
+            </strong> <br>
+            <span class="car-model">10km . 2026</span>
+        <address class="car-address"> sadar-karacki  </address>
+        <span class="upload-date">1days ago</span>
+            
+        </div>
+    
+
+</article>
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLhhICGIlyNYsGGZfijXEiz5yzsp0n9gbC5w&s" alt="">
+        </picture> 
+        <div id="mobile-price-car">
+            <h4 id="price">RS2,70 lac   </h4>
+            <strong class="car-name">yamaha ybr125  bike for sale 
+            </strong> <br>
+            <span class="car-model">10km . 2023</span>
+        <address class="car-address"> sadar-karacki  </address>
+        <span class="upload-date">3days ago</span>
+            
+        </div>
+    </article>
+
+
+<article>
+
+    <div class="image-box">
+        <picture class="parent-image">
+        <img class="mobile" src="https://images.olx.com.pk/thumbnails/578020973-400x300.jpeg" alt="">
+        </picture> 
+        <div id="mobile-price-car">
+            <h4 id="price">RS3,50 lac   </h4>
+            <strong class="car-name">suzuki ybr110cc  bike for sale 
+            </strong> <br>
+            <span class="car-model">100km . 2024</span>
+        <address class="car-address"> malir-karacki  </address>
+        <span class="upload-date">31days ago</span>
+            
+        </div>
+    </article>
+
+
+    <div class="bottom-ad">
+        <img src="https://tpc.googlesyndication.com/daca_images/simgad/1213924285208684238" alt="">
+
+    </div>
+</main>
+
+    <footer>
+
+        <nav class="footer-top">
+            <span>
+            <h2 class="footer-black-line">find amazing deals on the go. </h2>
+            <h2 class="footer-blue-line">download olx app now!</h2>
+            </span>
+
+
+            
+            <picture>
+                <img id="olx-ad" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkiLyZLVeYWY2SOBiVd0IZo6odda3Ue8jdbQ&s" alt="">
+            </picture>
+                <img src="data:image/jpeg;base64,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" alt="">
+
+        </nav>
+
+
+        <div class="footer-list">
+            <section class="popular-categories">
+            <h2>popular categories</h2>
+
+            <ul>
+                <li class="footer-li">cars</li>
+                <li class="footer-li">flats for rent</li>
+                <li class="footer-li">mobile phones</li>
+                <li class="footer-li">jobs</li>
+                
+            </ul>
+            </section>
+
+            <section class="trending-searches">
+                <h2>trending searches</h2>
+
+                <ul>
+
+                    <li class="footer-li">bikes</li>
+                    <li class="footer-li">watches</li>
+                    <li class="footer-li">books</li>
+                    <li class="footer-li">dogs</li>
+                </ul>
+
+            </section>
+
+            <section class="about-us">
+                <h2>about us </h2>
+                <!-- <ul> -->
+                    <li class="footer-li">olx bolgs</li>
+                    <li class="footer-li">contact us</li>
+                    <li class="footer-li">olx for businesses</li>
+                </ul>
+                
+            </section>
+            <section class="olx">
+              <h2>olx</h2>
+                <!-- <ul class="uli"> -->
+                    <li class="footer-li">help</li>
+                    <li class="footer-li">sitemap</li>
+                    <li class="footer-li">terms of use</li>
+                    <li class="footer-li">privacy policy</li>
+                </ul>
+            </section>
+            <section class="follow-us">
+                <h2>follow us</h2>
+                <a href="">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor" stroke-linejoin="bevel"></path><path d="M24.54 14h2.25l-4.9 5.61 5.77 7.64h-4.52l-3.55-4.63-4.05 4.63h-2.25l5.25-6L13 14h4.64l3.2 4.23 3.7-4.23zm-.78 11.9H25l-8.04-10.62h-1.34l8.13 10.63z" fill="currentColor"></path></svg>
+                </a>
+                <a href="">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor" stroke-linejoin="bevel"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M20 11.67a8.36 8.36 0 0 0-8.33 8.38 8.37 8.37 0 0 0 7.03 8.28v-5.86h-2.12v-2.42h2.12V18.2c0-2.1 1.24-3.26 3.15-3.26.9 0 1.86.17 1.86.17v2.06h-1.05c-1.04 0-1.36.65-1.36 1.3v1.58h2.31l-.37 2.42H21.3v5.86a8.37 8.37 0 0 0 7.03-8.28A8.36 8.36 0 0 0 20 11.67z" fill="currentColor"></path></svg>
+                </a>
+                <a href="">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor" stroke-linejoin="bevel"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M18.5 22.76v-5.1l4.48 2.55-4.49 2.55zm9.97-6.7a2.16 2.16 0 0 0-1.52-1.53c-1.33-.36-6.7-.36-6.7-.36s-5.37 0-6.7.36a2.16 2.16 0 0 0-1.53 1.52c-.35 1.35-.35 4.16-.35 4.16s0 2.81.35 4.16c.2.74.78 1.33 1.52 1.53 1.34.36 6.7.36 6.7.36s5.38 0 6.71-.36c.74-.2 1.32-.79 1.52-1.53.36-1.35.36-4.16.36-4.16s0-2.8-.36-4.16z" fill="currentColor"></path></svg>
+                </a>
+                <a href="">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor" stroke-linejoin="bevel"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M24.17 11.67h-8.34a4.17 4.17 0 0 0-4.16 4.16v8.34a4.17 4.17 0 0 0 4.16 4.16h8.34a4.17 4.17 0 0 0 4.16-4.16v-8.34c0-2.3-1.86-4.16-4.16-4.16zm0 1.66a2.5 2.5 0 0 1 2.5 2.5v8.34a2.5 2.5 0 0 1-2.5 2.5h-8.34a2.5 2.5 0 0 1-2.5-2.5v-8.34a2.5 2.5 0 0 1 2.5-2.5h8.34zM20 15.83a4.17 4.17 0 1 0 0 8.34 4.17 4.17 0 0 0 0-8.34zm0 1.67a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm4.45-1.12a.83.83 0 1 0 0-1.66.83.83 0 0 0 0 1.66z" fill="currentColor"></path></svg>
+                </a>
+
+
+            </section>
+
+            
+
+        </div>
+
+
+    </footer>
+
+
+
+</body>
+</html>
